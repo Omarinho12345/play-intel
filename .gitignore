@@ -1,0 +1,8 @@
+.venv/
+node_modules/
+data/
+logs/
+charts.log
+__pycache__/
+*.bak
+*.log
